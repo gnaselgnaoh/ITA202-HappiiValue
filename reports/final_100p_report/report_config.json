@@ -1,0 +1,43 @@
+{
+  "school": "TRƯỜNG CAO ĐẲNG FPT POLYTECHNIC CƠ SỞ TÂY NGUYÊN",
+  "department": "NGÀNH: CÔNG NGHỆ THÔNG TIN",
+  "major": "CHUYÊN NGÀNH: LẬP TRÌNH ỨNG DỤNG TRÍ TUỆ NHÂN TẠO",
+  "course": "Học máy cơ bản (ITA202)",
+  "title": "ỨNG DỤNG HỌC MÁY TRONG ĐỊNH GIÁ HỢP LÝ, GỢI Ý GIAO DỊCH VÀ QUẢN TRỊ RỦI RO CỔ PHIẾU NGÀNH NGÂN HÀNG",
+  "subtitle": "Sản phẩm phần mềm: Hệ thống hỗ trợ quyết định đầu tư HappiiValue v2",
+  "lecturer": "Lê Hồng Sơn",
+  "group_name": "Happii - Lớp: AI21301",
+  "location_date": "BUÔN MA THUỘT, THÁNG 12 NĂM 2026",
+  "video_demo_link": "[https://drive.google.com/drive/folders/1DnIh0zASlwyJwNNlHH1Hxx-YYLRzqRwX?usp=sharing) tại đây]",
+  "repo_link": "[Dán đường link mã nguồn GitHub / Google Drive tại đây]",
+  "members": [
+    {
+      "name": "Hoàng Lê Minh Sang",
+      "student_id": "PK04346",
+      "role": "Tiền xử lý, Mô hình Học máy, Tinh chỉnh, Đánh giá & Báo cáo",
+      "tasks": "Xử lý dữ liệu, chuẩn hóa chia tách. Triển khai và đối chiếu 5 mô hình (Linear, Ridge L2, KNN, Decision Tree, Random Forest), GridSearchCV TimeSeriesSplit, phân cụm K-Means, kiểm thử 20 phiên gần nhất.",
+      "contribution_pct": "30%"
+    },
+    {
+      "name": "Nguyễn Văn Phúc",
+      "student_id": "PK04704",
+      "role": "Kiến trúc hệ thống, Module Kỹ thuật 5-EMA + MACD & Backend/Web",
+      "tasks": "Thiết kế kiến trúc tổng thể FastAPI + React, xây dựng module độc lập 5-EMA + MACD & quản trị vốn, tích hợp mô hình .pkl vào Web App, xây dựng giao diện 7 màn hình & kiểm thử tự động.",
+      "contribution_pct": "25%"
+    },
+    {
+      "name": "Thái Hoàng Bảo",
+      "student_id": "PK04482",
+      "role": "Thu thập dữ liệu & Kiểm chứng Backtest",
+      "tasks": "Thiết kế luồng thu thập dữ liệu miễn phí DNSE/VNDIRECT/Vietcap IQ, xử lý độ trễ BCTC 45 ngày, kiểm chứng Backtest Walk-Forward và rà soát tài liệu.",
+      "contribution_pct": "23%"
+    },
+    {
+      "name": "Lục Văn Phương",
+      "student_id": "PK04457",
+      "role": "Thiết kế UX/UI, Kiểm thử hệ thống (UAT)",
+      "tasks": "Phân tích chân dung người dùng, thiết kế luồng màn hình tối giản, thực thi bộ 40 Test Cases & 6 kịch bản UAT, ghi nhận nhật ký sửa lỗi và tổng hợp báo cáo – video demo.",
+      "contribution_pct": "22%"
+    }
+  ]
+}

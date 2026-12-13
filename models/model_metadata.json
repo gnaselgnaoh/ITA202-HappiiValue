@@ -1,0 +1,78 @@
+{
+  "best_valuation_model": "Ridge Regression (L2)",
+  "best_forecast_model": "Linear Regression",
+  "fundamental_features": [
+    "eps",
+    "bvps",
+    "roe_pct",
+    "log_market_cap",
+    "profit_growth_pct",
+    "roa_pct",
+    "nim_pct",
+    "cir_pct",
+    "roe_vs_sector"
+  ],
+  "full_features": [
+    "eps",
+    "bvps",
+    "roe_pct",
+    "log_market_cap",
+    "profit_growth_pct",
+    "lag_1",
+    "lag_2",
+    "ma5",
+    "ma20",
+    "prev_price_range",
+    "prev_return_pct",
+    "atr_14",
+    "volume_ma5_ratio"
+  ],
+  "valuation_best_params": {
+    "Linear Regression": {},
+    "Ridge Regression (L2)": {
+      "model__alpha": 10.0
+    },
+    "KNN Regressor": {
+      "model__metric": "manhattan",
+      "model__n_neighbors": 35,
+      "model__weights": "distance"
+    },
+    "Decision Tree": {
+      "model__max_depth": 8,
+      "model__min_samples_leaf": 30
+    },
+    "Random Forest": {
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 25,
+      "model__n_estimators": 100
+    }
+  },
+  "forecast_best_params": {
+    "Linear Regression": {},
+    "Ridge Regression (L2)": {
+      "model__alpha": 0.1
+    },
+    "KNN Regressor": {
+      "model__metric": "manhattan",
+      "model__n_neighbors": 5,
+      "model__weights": "distance"
+    },
+    "Decision Tree": {
+      "model__max_depth": 12,
+      "model__min_samples_leaf": 10
+    },
+    "Random Forest": {
+      "model__max_depth": 10,
+      "model__min_samples_leaf": 10,
+      "model__n_estimators": 200
+    }
+  },
+  "kmeans_elbow_inertias": {
+    "2": 45.99,
+    "3": 30.69,
+    "4": 23.74,
+    "5": 17.28,
+    "6": 14.89,
+    "7": 10.78
+  }
+}

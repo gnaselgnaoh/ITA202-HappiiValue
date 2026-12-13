@@ -1,0 +1,20 @@
+symbol,name,short_name,tier
+VCB,Ngân hàng TMCP Ngoại thương Việt Nam,Vietcombank,Quốc doanh (Big 4)
+BID,Ngân hàng TMCP Đầu tư và Phát triển Việt Nam,BIDV,Quốc doanh (Big 4)
+CTG,Ngân hàng TMCP Công thương Việt Nam,VietinBank,Quốc doanh (Big 4)
+TCB,Ngân hàng TMCP Kỹ thương Việt Nam,Techcombank,Tư nhân lớn
+MBB,Ngân hàng TMCP Quân đội,MBBank,Tư nhân lớn
+ACB,Ngân hàng TMCP Á Châu,ACB,Tư nhân lớn
+VPB,Ngân hàng TMCP Việt Nam Thịnh Vượng,VPBank,Tư nhân lớn
+HDB,Ngân hàng TMCP Phát triển TP.HCM,HDBank,Tư nhân lớn
+STB,Ngân hàng TMCP Sài Gòn Thương Tín,Sacombank,Tư nhân lớn
+TPB,Ngân hàng TMCP Tiên Phong,TPBank,Tư nhân vừa
+VIB,Ngân hàng TMCP Quốc tế Việt Nam,VIB,Tư nhân vừa
+SHB,Ngân hàng TMCP Sài Gòn - Hà Nội,SHB,Tư nhân vừa
+LPB,Ngân hàng TMCP Lộc Phát Việt Nam,LPBank,Tư nhân vừa
+MSB,Ngân hàng TMCP Hàng Hải Việt Nam,MSB,Tư nhân vừa
+OCB,Ngân hàng TMCP Phương Đông,OCB,Tư nhân vừa
+EIB,Ngân hàng TMCP Xuất Nhập Khẩu Việt Nam,Eximbank,Tư nhân vừa
+SSB,Ngân hàng TMCP Đông Nam Á,SeABank,Tư nhân vừa
+NAB,Ngân hàng TMCP Nam Á,Nam A Bank,Tư nhân vừa
+BAB,Ngân hàng TMCP (BAB),BAB,Ngân hàng mở rộng (Người dùng thêm)
